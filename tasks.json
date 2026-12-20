@@ -17,15 +17,7 @@
     "name": "Мелкие задачи Коли",
     "time": 0,
     "isRunning": false,
-    "subtimers": [
-      {
-        "id": 1793801658006.855,
-        "name": "700",
-        "time": 180,
-        "isRunning": false,
-        "note": ""
-      }
-    ],
+    "subtimers": [],
     "paymentStatus": "unpaid",
     "categories": [
       "Общее время"
